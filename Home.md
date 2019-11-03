@@ -4,6 +4,6 @@ Welcome to the aAFullstack wiki!
 
 * [MVP List]()
 * [Sample State]()
-* [Schema]()
+* [Schema](https://github.com/rose-paul/aAFullstack/wiki/Schema)
 * [Backend Routes]()
 * [Frontend Routes and Components]()
