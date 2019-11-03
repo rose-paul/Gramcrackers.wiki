@@ -4,4 +4,29 @@
 
 # API Endpoints
 
-### working...
+## `users`
+
+* `GET /api/users` -- search for users
+* `POST /api/users` -- sign up
+
+## `session`
+
+* `POST /api/session` -- login
+* `DELTE /api/session` -- logout
+
+## `posts`
+
+* `GET /api/posts/:id` -- show page for specific post on profile
+* `POST /api/posts` -- make a post
+* `PATCH /api/posts/:id` -- edit a post
+* `DELETE /api/posts/:id` -- delete a post
+
+## `comments`
+
+* `POST /api/posts/:post_id/comments` -- make a comment
+* `DELETE /api/posts/:post_id/comments` -- delete a comment
+
+## `likes`
+
+* `POST /api/posts/:post_id/likes` -- like a post
+* `DELETE /api/posts/:post_id/likes` -- unlike a post
