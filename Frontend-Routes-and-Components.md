@@ -5,15 +5,15 @@
     * main component
 
 # Routes
-* `/`
+* `/main` -- protected route
   * `Feed`
 * `/{username}`
   * `ProfileComponent`
-* `/login`
+* `/login` -- auth route
   * `SessionForm`
-* `/signup`
+* `/signup` -- auth route
   * `SessionForm`
-* `/post`
+* `/post` 
   * `PostForm`
 * `/edit`
   * `PostForm`
