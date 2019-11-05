@@ -19,13 +19,12 @@
 * Logged in users can like/unlike comments.
 * Like count is displayed.
 * Users can click and see who liked the post. 
-##  6. Followers
+##  6. Follows/Feed
 * Logged in users can follow other users and vice versa. 
 * Logged in users can see who they are following and who is following them. 
-##  7. Feed
 * Users have a home feed that displays posts (their own and those they follow). 
 * Feed automatically fetches new content on scroll down. 
-##  8. Profile
+##  7. Profile
 * Users have a profile page that displays their posts and info. 
-##  9. Direct Messaging.
-##  10. Search.
+##  8. Direct Messaging.
+##  9. Search.
