@@ -13,9 +13,11 @@
   * `SessionForm`
 * `/signup` -- auth route
   * `SessionForm`
-* `/post` 
+* `/post/new` 
   * `PostForm`
-* `/edit`
+* `/post/:postId`
+  * `PostShow`
+* `/post/:postId/edit`
   * `PostForm`
 * `/{username}/followers`
   * `FollowerIndex`
