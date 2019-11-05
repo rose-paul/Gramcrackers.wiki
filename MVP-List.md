@@ -5,9 +5,9 @@
 * Users can sign up, sign in and sign out.
 * Users can demo site as guest.
 * Users must have account to create content.
-##  3. Posts
+##  3. Posts/Profiles
 * Logged in users can create, edit and delete their own posts.
-* Users can view posts.
+* Users can view posts on profiles.
 ##  4. Comments
 * Logged in users can comment on their own and others' posts.
 * Logged in users can comment on their own and others' comments.
