@@ -24,7 +24,6 @@
 * Logged in users can see who they are following and who is following them. 
 * Users have a home feed that displays posts (their own and those they follow). 
 * Feed automatically fetches new content on scroll down. 
-##  7. Profile
-* Users have a profile page that displays their posts and info. 
-##  8. Direct Messaging.
-##  9. Search.
+## **Bonuses**
+##  7. Direct Messaging.
+##  8. Search.
