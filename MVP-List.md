@@ -1,3 +1,5 @@
+**Gram**crackers is an Instagram clone that allows users share photos/videos with each other and interact through following and comments. 
+
 ## 1. Hosting on Heroku.
 ## 2. User Auth
 * Users can sign up, sign in and sign out.
