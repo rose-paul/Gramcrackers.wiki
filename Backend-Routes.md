@@ -23,10 +23,12 @@
 
 ## `comments`
 
-* `POST /api/posts/:post_id/comments` -- make a comment
-* `DELETE /api/posts/:post_id/comments` -- delete a comment
+* `POST /api/posts/:post_id/comments` -- make a comment on a post
+* `DELETE /api/posts/:post_id/comments` -- delete a comment on a post
 
 ## `likes`
 
 * `POST /api/posts/:post_id/likes` -- like a post
 * `DELETE /api/posts/:post_id/likes` -- unlike a post
+* `POST /api/comments/:comment_id/likes' -- like a comment
+* `DELETE /api/comments/:comment_id/likes' -- unlike a comment
