@@ -24,6 +24,7 @@
 * Logged in users can see who they are following and who is following them. 
 * Users have a home feed that displays posts (their own and those they follow). 
 * Feed automatically fetches new content on scroll down. 
+## 7. Production REAME
 ## **Bonuses**
 ##  7. Direct Messaging.
 ##  8. Search.
