@@ -32,3 +32,8 @@
 * `DELETE /api/posts/:post_id/likes` -- unlike a post
 * `POST /api/comments/:comment_id/likes' -- like a comment
 * `DELETE /api/comments/:comment_id/likes' -- unlike a comment
+
+## `following`
+
+* `POST /api/users/:user_id/follow` -- follow a user
+* `DELETE /api/users/:user_id/follow` -- unfollow a user
