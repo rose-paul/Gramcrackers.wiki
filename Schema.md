@@ -67,5 +67,5 @@
 * self joins establishing relationship between users
 * both keys refer to users table
 
-###  todo: Saving photos to collection. 
+
 
