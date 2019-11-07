@@ -12,7 +12,7 @@
 ## `session`
 
 * `POST /api/session` -- login
-* `DELTE /api/session` -- logout
+* `DELETE /api/session` -- logout
 
 ## `posts`
 
